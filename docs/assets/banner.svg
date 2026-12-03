@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="360" viewBox="0 0 1120 360" role="img" aria-labelledby="title desc">
+  <title id="title">Modern README Templates</title>
+  <desc id="desc">A collection of clean, reusable README layouts represented by layered document cards.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101522"/><stop offset="1" stop-color="#202A3A"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#45C9A5"/><stop offset="1" stop-color="#7C8CFF"/></linearGradient>
+  </defs>
+  <rect width="1120" height="360" rx="26" fill="url(#bg)"/>
+  <g fill="none" stroke="#B8C2D8" stroke-opacity=".12"><path d="M0 64h1120M0 112h1120M0 160h1120M0 208h1120M0 256h1120M0 304h1120"/><path d="M64 0v360M112 0v360M160 0v360M208 0v360M256 0v360M304 0v360"/></g>
+  <g transform="translate(744 64) rotate(7 132 112)" opacity=".55"><rect width="230" height="206" rx="16" fill="#27364A" stroke="#7C8CFF"/><path d="M28 42h112M28 66h164M28 90h132M28 136h164M28 160h108" stroke="#B7C3D7" stroke-width="8" stroke-linecap="round"/></g>
+  <g transform="translate(824 100) rotate(-5 132 112)"><rect width="230" height="206" rx="16" fill="#192637" stroke="#45C9A5" stroke-width="2"/><rect x="22" y="24" width="44" height="10" rx="5" fill="url(#accent)"/><path d="M22 62h152M22 86h184M22 110h122M22 154h184M22 178h108" stroke="#A8B5C9" stroke-opacity=".65" stroke-width="8" stroke-linecap="round"/></g>
+  <g font-family="Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif"><text x="70" y="96" fill="#45C9A5" font-size="16" font-weight="700" letter-spacing="3">OPEN SOURCE · MARKDOWN</text><text x="66" y="177" fill="#F4F6FB" font-size="50" font-weight="750" letter-spacing="-1.6">Modern README</text><text x="66" y="232" fill="#F4F6FB" font-size="50" font-weight="750" letter-spacing="-1.6">Templates</text><text x="70" y="282" fill="#B8C2D8" font-size="19">Clear starting points for projects worth explaining.</text></g>
+</svg>

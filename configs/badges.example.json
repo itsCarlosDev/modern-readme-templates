@@ -1,0 +1,15 @@
+{
+  "badges": [
+    {
+      "label": "license",
+      "message": "MIT",
+      "color": "7C8CFF",
+      "url": "https://github.com/{{owner}}/{{repo}}/blob/main/LICENSE"
+    },
+    {
+      "label": "status",
+      "message": "in development",
+      "color": "F2B866"
+    }
+  ]
+}
